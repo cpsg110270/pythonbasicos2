@@ -1,6 +1,12 @@
-# Entorno virtual
+# Entornos virtuales
 .venv/
-
+venv/
+entvirt/
 # Archivos Python
 __pycache__/
-*.pyc
+*.py[cod]
+# Archivos temporales
+*.tmp
+*.log
+git_backup/ 
+s5/ejercicio/profesor_temp/ 

@@ -1,7 +1,4 @@
-Proyecto de aprendizaje de Python
+# Curso de python desde cero
+Ejercicios y proyectos del curso
 
-Objetivo:
-Practicar los fundamentos de Python y aprender
-a utilizar Git para el control de versiones.
-
-Autora: Claudia Sanchez
+segunda prueba
